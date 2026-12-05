@@ -12,14 +12,14 @@ Jupyter notebook exercises for the Numerical Computations course taught by **Dr.
 | Term | Fall 1405 |
 | Teaching assistant / repository maintainer | [@amirrrreza](https://github.com/amirrrreza) |
 | Teaching team | **Three teaching assistants** |
-| My responsibility | **Four student groups** |
+| My responsibility | Question design for **four student groups**; learning support for **all students** |
 | Main tools | Python, NumPy, Matplotlib, and Jupyter Notebook |
 
 The course introduces numerical methods for solving physics problems when analytical approaches are difficult or impractical. It emphasizes understanding each method's advantages, limitations, and numerical errors. Basic familiarity with computers and at least one programming language is expected.
 
 ## Scope of this repository
 
-The course had **three teaching assistants**. My TA responsibility was limited to **four student groups**. This repository contains the exercise materials I prepared or shared for those groups.
+The course had **three teaching assistants**. My question-design responsibility covered **four student groups**, while I helped **all students** with questions and learning difficulties. This repository contains the exercise materials I prepared or shared for the course.
 
 The notebooks currently available here are from **Sessions 2, 3, and 4**. Session numbers identify tutorial sessions; the second number in a filename identifies an exercise sample.
 
